@@ -2,6 +2,7 @@
     tar xf noip-duc_3.0.0-beta.5.tar.gz
     cd noip-duc_3.0.0-beta.5
     curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+    sudo apt install cargo
     cargo build --release
 
 If you encounter an error here, you might need to restart your shell. See the following warning from the Rust installer:
