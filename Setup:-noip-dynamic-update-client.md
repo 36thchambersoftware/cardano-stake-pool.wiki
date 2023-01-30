@@ -28,6 +28,8 @@ Please edit the /debian/service file and change line 7 to:
 
     ExecStart=/usr/local/bin/noip-duc
 
+Copy the service
+
     sudo cp debian/service /etc/systemd/system/noip-duc.service
 
 Create and edit the file /etc/default/noip-duc
