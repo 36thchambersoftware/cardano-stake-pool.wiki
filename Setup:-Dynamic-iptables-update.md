@@ -39,6 +39,10 @@ Create /etc/iptables_update.bash
       fi
     fi
 
-Add to crontab
+Then:
 
-    */5 * * * * root /etc/iptables_update.bash > /dev/null 2>&1
+    sudo crontab -e
+
+Paste at the end
+
+    */5 * * * * root /etc/iptables_update.bash
