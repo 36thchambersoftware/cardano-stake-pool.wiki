@@ -1,0 +1,18 @@
+Check out to latest head
+
+    git pull
+    git checkout $(curl -s https://api.github.com/repos/input-output-hk/cardano-node/releases/latest | jq -r .tag_name)
+
+Rebuild cardano
+
+    cabal update
+    cabal build cardano-node cardano-cli
+
+Shut down cardano-node
+
+    sudo cp -p "$(./scripts/bin-path.sh cardano-node)" /usr/local/bin/cardano-node
+    sudo cp -p "$(./scripts/bin-path.sh cardano-cli)" /usr/local/bin/cardano-cli
+    cardano-node --version
+    cardano-cli --version
+
+Start cardano-node
