@@ -16,5 +16,5 @@ Shut down cardano-node, Copy new binaries to replace the old ones and Start card
     sudo cp -p "$(./scripts/bin-path.sh cardano-cli)" /usr/local/bin/cardano-cli
     cardano-node --version
     cardano-cli --version
-    sudo systemctl stop cardano-node.service
+    sudo systemctl start cardano-node.service
     
