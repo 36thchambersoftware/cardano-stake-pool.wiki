@@ -9,11 +9,12 @@ Rebuild cardano
     cabal update
     cabal build cardano-node cardano-cli
 
-Shut down cardano-node
+Shut down cardano-node, Copy new binaries to replace the old ones and Start cardano-node.
 
+    sudo systemctl stop cardano-node.service
     sudo cp -p "$(./scripts/bin-path.sh cardano-node)" /usr/local/bin/cardano-node
     sudo cp -p "$(./scripts/bin-path.sh cardano-cli)" /usr/local/bin/cardano-cli
     cardano-node --version
     cardano-cli --version
-
-Start cardano-node
+    sudo systemctl stop cardano-node.service
+    
