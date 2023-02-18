@@ -24,7 +24,7 @@ Example:
 
     noip-duc -g myhostname.ddns.net -u username -p password
 
-Please edit the /debian/service file and change line 7 to:
+Please edit the debian/service file and change line 7 to:
 
     ExecStart=/usr/local/bin/noip-duc
 
