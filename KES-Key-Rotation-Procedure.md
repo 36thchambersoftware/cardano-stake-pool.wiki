@@ -1,4 +1,6 @@
-1. On BP
+## 1. Grab current info from BP
+
+On BP
 
     cardano-cli query kes-period-info --mainnet --op-cert-file $NODE_HOME/node.cert
 
@@ -7,7 +9,9 @@ Make note of these:
     "qKesNodeStateOperationalCertificateNumber": 3,
     "qKesOnDiskOperationalCertificateNumber": 4,
 
-2. Get the KES period:
+## 2. Make New KES Keys
+
+Get the KES period:
 
     cardano-cli query tip --mainnet
 
@@ -22,7 +26,9 @@ Now create new KES keys:
 
 Move the new kes.vkey to the Air Gapped machine
 
-3. Issue the new node.cert.
+## 3. Use new KES key to create new node.cert
+
+Issue the new node.cert.
 
     cardano-cli node issue-op-cert \
         --kes-verification-key-file kes.vkey \
@@ -35,7 +41,9 @@ Copy the new node.cert to the BP and restart cardano.
 
     sudo systemctl restart cardano-node
 
-4. After restart, verify the original numbers looked at.
+## 4. Verify everything looks right
+
+After restart, verify the original numbers looked at.
 
      cardano-cli query kes-period-info --mainnet --op-cert-file $NODE_HOME/node.cert
 
@@ -43,6 +51,8 @@ If they're more than 1 apart, roll back the counter.
 
     "qKesNodeStateOperationalCertificateNumber": 3,
     "qKesOnDiskOperationalCertificateNumber": 5, // Needs to be 4
+
+## 5. Rollback counter
 
 On the Air Gapped machine:
 
