@@ -4,6 +4,17 @@ Check out to latest head
     git pull
     git checkout $(curl -s https://api.github.com/repos/input-output-hk/cardano-node/releases/latest | jq -r .tag_name)
 
+IF NECESSARY - Update ghc and cabal
+
+    ghcup upgrade
+    ghcup install ghc <GHCVersionNumber>
+    ghcup set ghc <GHCVersionNumber>
+    ghc --version
+
+    ghcup install cabal <CabalVersionNumber>
+    ghcup set cabal <CabalVersionNumber>
+    cabal --version
+
 Rebuild cardano
 
     cabal update
