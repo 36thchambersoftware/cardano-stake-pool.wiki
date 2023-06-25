@@ -18,7 +18,17 @@ IF NECESSARY - Update ghc and cabal
 Get any new/updated configs - for example
 
     cd $NODE_HOME
+    mv config.json config.json.1
+    mv byron-genesis.json byron-genesis.json.1
+    mv shelley-genesis.json shelley-genesis.json.1
+    mv alonzo-genesis.json alonzo-genesis.json.1
     wget https://book.world.dev.cardano.org/environments/preview/config.json
+    wget https://book.world.dev.cardano.org/environments/preview/byron-genesis.json
+    wget https://book.world.dev.cardano.org/environments/preview/shelley-genesis.json
+    wget https://book.world.dev.cardano.org/environments/preview/alonzo-genesis.json
+    wget https://book.world.dev.cardano.org/environments/preview/db-sync-config.json
+    wget https://book.world.dev.cardano.org/environments/preview/submit-api-config.json
+    wget https://book.world.dev.cardano.org/environments/preview/conway-genesis.json
 
 Rebuild cardano
 
