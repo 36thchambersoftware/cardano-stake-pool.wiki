@@ -15,6 +15,11 @@ IF NECESSARY - Update ghc and cabal
     ghcup set cabal <CabalVersionNumber>
     cabal --version
 
+Get any new/updated configs - for example
+
+    cd $NODE_HOME
+    wget https://book.world.dev.cardano.org/environments/preview/config.json
+
 Rebuild cardano
 
     cabal update
