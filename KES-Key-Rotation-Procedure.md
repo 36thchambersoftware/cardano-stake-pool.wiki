@@ -26,7 +26,7 @@ Now create new KES keys:
 
 Move the new kes.vkey to the Air Gapped machine
 
-## 3. Use new KES key to create new node.cert
+## 3. Use new KES key to create new node.cert on the Air Gapped Machine
 
 Issue the new node.cert.
 
