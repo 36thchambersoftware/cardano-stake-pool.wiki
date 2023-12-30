@@ -2,7 +2,7 @@ Check out to latest head
 
     cd $HOME/git/cardano-node
     git pull
-    git checkout $(curl -s https://api.github.com/repos/input-output-hk/cardano-node/releases/latest | jq -r .tag_name)
+    git checkout $(curl -s https://api.github.com/repos/IntersectMBO/cardano-node/releases/latest | jq -r .tag_name)
 
 IF NECESSARY - Update ghc and cabal
 
