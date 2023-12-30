@@ -37,7 +37,7 @@ Get any new/updated configs - for example
 
 Rebuild cardano
 
-    cd $NODE_HOME
+    cd $HOME/git/cardano-node
     cabal update
     cabal build cardano-node cardano-cli
 
