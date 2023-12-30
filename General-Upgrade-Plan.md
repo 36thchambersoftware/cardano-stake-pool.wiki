@@ -22,13 +22,13 @@ Get any new/updated configs - for example
     mv byron-genesis.json byron-genesis.json.1
     mv shelley-genesis.json shelley-genesis.json.1
     mv alonzo-genesis.json alonzo-genesis.json.1
-    wget https://book.world.dev.cardano.org/environments/mainnet/config.json
-    wget https://book.world.dev.cardano.org/environments/mainnet/byron-genesis.json
-    wget https://book.world.dev.cardano.org/environments/mainnet/shelley-genesis.json
-    wget https://book.world.dev.cardano.org/environments/mainnet/alonzo-genesis.json
-    wget https://book.world.dev.cardano.org/environments/mainnet/db-sync-config.json
-    wget https://book.world.dev.cardano.org/environments/mainnet/submit-api-config.json
-    wget https://book.world.dev.cardano.org/environments/mainnet/conway-genesis.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/config.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/byron-genesis.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/shelley-genesis.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/alonzo-genesis.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/db-sync-config.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/submit-api-config.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/conway-genesis.json
 
 Rebuild cardano
 
