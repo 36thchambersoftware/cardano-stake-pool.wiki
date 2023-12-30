@@ -17,7 +17,7 @@ IF NECESSARY - Update ghc and cabal
 
 Get any new/updated configs - for example
 
-    cd $NODE_HOME
+    cd $NODE_HOME/config
     mv config.json config.json.1
     mv alonzo-genesis.json alonzo-genesis.json.1
     mv byron-genesis.json byron-genesis.json.1
