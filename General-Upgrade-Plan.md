@@ -37,6 +37,7 @@ Get any new/updated configs - for example
 
 Rebuild cardano
 
+    cd $NODE_HOME
     cabal update
     cabal build cardano-node cardano-cli
 
