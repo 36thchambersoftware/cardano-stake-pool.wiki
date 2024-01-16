@@ -1,3 +1,4 @@
+### Main
 Check out to latest head
 
     cd $HOME/git/cardano-node
@@ -50,3 +51,11 @@ Shut down cardano-node, Copy new binaries to replace the old ones and Start card
     cardano-cli --version
     sudo systemctl start cardano-node.service
     
+### Secondary
+    Get any new configs
+    sudo systemctl stop cardano-node.service
+    copy cardano-node and cardano-cli from upgraded node to secondary node
+    sudo systemctl stop cardano-node.service
+    cardano-node --version
+    cardano-cli --version
+    sudo systemctl start cardano-node.service; clog
