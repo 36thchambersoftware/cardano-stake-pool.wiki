@@ -2,7 +2,7 @@
 
 On BP
 
-    cardano-cli query kes-period-info --mainnet --op-cert-file $NODE_HOME/node.cert
+    cardano-cli conway query kes-period-info --mainnet --op-cert-file $NODE_HOME/node.cert
 
 Make note of these:
 
