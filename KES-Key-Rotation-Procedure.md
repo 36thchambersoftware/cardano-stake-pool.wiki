@@ -48,7 +48,7 @@ Copy the new node.cert to the BP and restart cardano.
 
 After restart, verify the original numbers looked at.
 
-     cardano-cli query kes-period-info --mainnet --op-cert-file $NODE_HOME/node.cert
+     cardano-cli conway query kes-period-info --mainnet --op-cert-file $NODE_HOME/node.cert
 
 If they're more than 1 apart, roll back the counter. 
 
