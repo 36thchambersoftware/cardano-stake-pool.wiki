@@ -13,13 +13,16 @@ Make note of these:
 
 Get the KES period:
 
-    cardano-cli query tip --mainnet
+    cardano-cli conway query tip --mainnet
 
 Take the slot number and divide it by the `slotsPerKESPeriod` in the shelley genesis file.
 
     expr <Current Slot> / <slotsPerKESPeriod>
 
 This might be something like 733. Use this in the creation of the node.cert later.
+
+**Backup the KES keys**        
+
 Now create new KES keys:
 
     cardano-cli node key-gen-KES --verification-key-file kes.vkey --signing-key-file kes.skey
