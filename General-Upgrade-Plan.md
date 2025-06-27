@@ -34,6 +34,8 @@ Get any new/updated configs - for example
     wget https://book.play.dev.cardano.org/environments/mainnet/shelley-genesis.json
     wget https://book.play.dev.cardano.org/environments/mainnet/db-sync-config.json
     wget https://book.play.dev.cardano.org/environments/mainnet/submit-api-config.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/checkpoints.json
+    wget https://book.play.dev.cardano.org/environments/mainnet/peer-snapshot.json
 
 
 Rebuild cardano
