@@ -26,6 +26,8 @@ Get any new/updated configs - for example
     mv shelley-genesis.json shelley-genesis.json.1
     mv db-sync-config.json db-sync-config.json.1
     mv submit-api-config.json submit-api-config.json.1
+    mv peer-snapshot.json peer-snapshot.json.1
+    mv checkpoints.json checkpoints.json.1
 
     wget https://book.play.dev.cardano.org/environments/mainnet/config.json
     wget https://book.play.dev.cardano.org/environments/mainnet/alonzo-genesis.json
